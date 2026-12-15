@@ -55,6 +55,8 @@ If you prefer not to maintain your own server, use **ONLYOFFICE Docs Cloud**, wh
 
 #### Minimum version of ONLYOFFICE Docs plugin for WordPress is 6.1.0.
 
+Filling PDF forms requires ONLYOFFICE Docs 8.0.0 or later.
+
 1. Download the zipped plugin.
 2. Navigate to the **Plugins** section in your WordPress administrative dashboard.
 3. Click **Add New** at the top of the page.
