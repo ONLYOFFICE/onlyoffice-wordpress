@@ -53,7 +53,7 @@ If you prefer not to maintain your own server, use **ONLYOFFICE Docs Cloud**, wh
 
 ## Installing ONLYOFFICE Docs plugin for WordPress
 
-#### Minimum version of ONLYOFFICE Docs plugin for WordPress is 5.9.0.
+#### Minimum version of ONLYOFFICE Docs plugin for WordPress is 6.1.0.
 
 1. Download the zipped plugin.
 2. Navigate to the **Plugins** section in your WordPress administrative dashboard.
