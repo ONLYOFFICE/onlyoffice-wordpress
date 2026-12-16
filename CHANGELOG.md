@@ -1,11 +1,12 @@
 # Change Log
 
-##
+## [Unreleased]
 ## Changed
 - fixed editor not rendering on non-block themes 
 - fixed documents created with tinymce causing a block validation error
 - fixed inNewTab and showOpenButton attributes being ignored due to missing boolean casting.
 - changed the JWT secret key field to a password input with a show/hide toggle
+- fixed errors in the German and Spanish translations of the settings page
 
 ## 2.3.0
 ## Changed

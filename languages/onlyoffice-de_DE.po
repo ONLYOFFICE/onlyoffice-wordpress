@@ -15,7 +15,7 @@ msgstr ""
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:151
 msgid "Document Editing Service address"
-msgstr "die Adresse des Dokumentenbearbeitungsservices"
+msgstr "Adresse des Dokumentenbearbeitungsservices"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:165
 msgid "Document server JWT secret key"
