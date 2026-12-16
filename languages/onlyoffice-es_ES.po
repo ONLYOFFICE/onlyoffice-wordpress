@@ -2,14 +2,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Language: es_ES\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.1\n"
 
@@ -27,7 +27,7 @@ msgstr "Clave secreta (deje en blanco o desactive)"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Authorization header"
-msgstr "Encabezado de autenticacion"
+msgstr "Encabezado de autenticación"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:187
 msgid "Leave blank to use default header"
@@ -152,112 +152,111 @@ msgid "Do you want to apply the network settings?"
 msgstr "¿Desea aplicar los ajustes de red?"
 
 #. Plugin Name of the plugin
-#: onlyoffice.php
-#: includes/files/class-onlyoffice-plugin-files.php:53
+#: onlyoffice.php includes/files/class-onlyoffice-plugin-files.php:53
 msgid "ONLYOFFICE Docs"
-msgstr ""
+msgstr "ONLYOFFICE Docs"
 
 #. Plugin URI of the plugin
 #: onlyoffice.php
 msgid "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
-msgstr ""
+msgstr "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
 
 #. Description of the plugin
 #: onlyoffice.php
 msgid "Add ONLYOFFICE Docs blocks to posts to allow your site visitors to view the inserted file without downloading. Edit and collaborate on office documents from the admin dashboard."
-msgstr ""
+msgstr "Añada bloques de ONLYOFFICE Docs a las entradas para que los visitantes de su sitio puedan ver el archivo insertado sin descargarlo. Edite documentos de oficina y colabore en ellos desde el panel de administración."
 
 #. Author of the plugin
 #: onlyoffice.php
 msgid "Ascensio System SIA"
-msgstr ""
+msgstr "Ascensio System SIA"
 
 #. Author URI of the plugin
 #: onlyoffice.php
 msgid "https://www.onlyoffice.com"
-msgstr ""
+msgstr "https://www.onlyoffice.com/es"
 
 #: controllers/js/frontend-controller.js:22
 msgid "ONLYOFFICE cannot be reached. Please contact admin"
-msgstr ""
+msgstr "No se puede establecer contacto con ONLYOFFICE. Por favor, contacte con admin"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Width"
-msgstr ""
+msgstr "Anchura"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Height"
-msgstr ""
+msgstr "Altura"
 
 #: editor.php:69
 msgid "Sorry, you are not allowed to view this item."
-msgstr ""
+msgstr "Lo sentimos, no tiene permiso para ver este elemento."
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:140
 msgid "Name"
-msgstr ""
+msgstr "Nombre"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:141
 msgid "Extension"
-msgstr ""
+msgstr "Extensión"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:142
 msgid "Date"
-msgstr ""
+msgstr "Fecha"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:143
 msgid "Size"
-msgstr ""
+msgstr "Tamaño"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:144
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Link"
-msgstr ""
+msgstr "Enlace"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #, php-format
 msgid "Last edited by %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Última edición de %1$s el %2$s a las %3$s"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr ""
+msgstr "F j, Y"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr ""
+msgstr "g:i a"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 #, php-format
 msgid "Last edited on %1$s at %2$s"
-msgstr ""
+msgstr "Última edición el %1$s a las %2$s"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Copy URL"
-msgstr ""
+msgstr "Copiar URL"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:308
 msgid "Copied!"
-msgstr ""
+msgstr "¡Copiado!"
 
 #: includes/files/class-onlyoffice-plugin-files.php:107
 msgid "Search"
-msgstr ""
+msgstr "Buscar"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:431
 msgid "Settings saved."
-msgstr ""
+msgstr "Ajustes guardados."
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:546
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:547
 msgid "OK"
-msgstr ""
+msgstr "OK"
