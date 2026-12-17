@@ -7,7 +7,7 @@
 - fixed inNewTab and showOpenButton attributes being ignored due to missing boolean casting.
 - changed the JWT secret key field to a password input with a show/hide toggle
 - fixed errors in the German and Spanish translations of the settings page
-- fixed errors in the French, Italian, Japanese, Russian, and Chinese translations of the settings page
+- added missing translations and localized date formats for German, Spanish, French, Italian, Japanese, Russian, and Chinese
 
 ## 2.3.0
 ## Changed
