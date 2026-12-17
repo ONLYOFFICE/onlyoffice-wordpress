@@ -211,7 +211,7 @@ msgstr "大小"
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:144
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Link"
-msgstr "連結"
+msgstr "链接"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
@@ -259,4 +259,4 @@ msgstr "取消"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:547
 msgid "OK"
-msgstr "確定"
+msgstr "好的"

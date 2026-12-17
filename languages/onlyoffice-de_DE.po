@@ -255,7 +255,7 @@ msgstr "Einstellungen gespeichert."
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:546
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:547
 msgid "OK"
