@@ -261,3 +261,12 @@ msgstr "取消"
 #: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
 msgstr "好的"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "显示秘钥"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "隐藏秘钥"

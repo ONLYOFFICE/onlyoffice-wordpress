@@ -261,3 +261,12 @@ msgstr "Cancelar"
 #: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
 msgstr "OK"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "Mostrar la clave secreta"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "Ocultar la clave secreta"

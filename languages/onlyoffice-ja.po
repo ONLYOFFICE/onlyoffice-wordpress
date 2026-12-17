@@ -261,3 +261,12 @@ msgstr "キャンセル"
 #: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
 msgstr "OK"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "シークレットキーを表示"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "シークレットキーを非表示"
