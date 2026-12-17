@@ -224,13 +224,13 @@ msgstr "最后编辑者：%1$s，时间：%2$s %3$s"
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr "F j, Y"
+msgstr "Y年n月j日"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr "g:i a"
+msgstr "H:i"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289

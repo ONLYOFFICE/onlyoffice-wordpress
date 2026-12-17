@@ -224,13 +224,13 @@ msgstr "Dernière modification par %1$s le %2$s à %3$s"
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr "F j, Y"
+msgstr "j F Y"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr "g:i a"
+msgstr "H:i"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
