@@ -23,7 +23,7 @@ msgstr "Clave secreta JWT del Servidor de documentos"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:173
 msgid "Secret key (leave blank to disable)"
-msgstr "Clave secreta (deje en blanco o desactive)"
+msgstr "Clave secreta (deje en blanco para desactivar)"
 
 #: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Authorization header"

@@ -1,6 +1,6 @@
 # Change Log
 
-##
+## [Unreleased]
 ## Changed
 - fixed editor not rendering on non-block themes 
 - fixed documents created with tinymce causing a block validation error
