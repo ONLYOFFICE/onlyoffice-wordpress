@@ -2,34 +2,34 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Language: de_DE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.1\n"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:151
+#: includes/settings/class-onlyoffice-plugin-settings.php:157
 msgid "Document Editing Service address"
 msgstr "Adresse des Dokumentenbearbeitungsservices"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:165
+#: includes/settings/class-onlyoffice-plugin-settings.php:171
 msgid "Document server JWT secret key"
 msgstr "Geheimer JWT-Schlüssel vom Document Server"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:173
+#: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Secret key (leave blank to disable)"
 msgstr "Geheimer Schlüssel (freilassen, um zu deaktivieren)"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:179
+#: includes/settings/class-onlyoffice-plugin-settings.php:185
 msgid "Authorization header"
 msgstr "Authorization-Header"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:187
+#: includes/settings/class-onlyoffice-plugin-settings.php:193
 msgid "Leave blank to use default header"
 msgstr "Leer lassen, um die standardmäßige Kopfzeile zu verwenden"
 
@@ -38,7 +38,7 @@ msgstr "Leer lassen, um die standardmäßige Kopfzeile zu verwenden"
 msgid "Open in ONLYOFFICE"
 msgstr "In ONLYOFFICE öffnen"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:343
+#: includes/settings/class-onlyoffice-plugin-settings.php:388
 msgid "Save Settings"
 msgstr "Änderungen speichern"
 
@@ -60,33 +60,33 @@ msgstr "Dateien"
 msgid "ONLYOFFICE Docs Settings"
 msgstr "ONLYOFFICE Docs Einstellungen "
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:279
+#: includes/settings/class-onlyoffice-plugin-settings.php:324
 msgid "Configure ONLYOFFICE Docs plugin settings."
 msgstr "Einstellungen von ONLYOFFICE Docs konfigurieren"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:252
+#: includes/settings/class-onlyoffice-plugin-settings.php:297
 msgid "Configure ONLYOFFICE Docs plugin settings for the whole network."
 msgstr "Konfigurieren Sie die Einstellungen des Plugins ONLYOFFICE Docs für das gesamte Netzwerk."
 
 #. translators: %s: Title WP Site.
-#: includes/settings/class-onlyoffice-plugin-settings.php:257
+#: includes/settings/class-onlyoffice-plugin-settings.php:302
 #, php-format
 msgid "Configure ONLYOFFICE Docs plugin settings for %s site."
 msgstr "Konfigurieren Sie die Einstellungen des Plugins ONLYOFFICE Docs für die Website %s."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:271
+#: includes/settings/class-onlyoffice-plugin-settings.php:316
 msgid "Blocked from changing settings by the Network administrator"
 msgstr "Der Netzwerkadministrator hat die Änderung der Einstellungen verhindert"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:203
+#: includes/settings/class-onlyoffice-plugin-settings.php:209
 msgid "Allow site administrators to configure plugin for their sites"
 msgstr "Erlauben Sie Site-Administratoren, Plugins für ihre Sites zu konfigurieren"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:143
+#: includes/settings/class-onlyoffice-plugin-settings.php:149
 msgid "Inherit Network Settings"
 msgstr "Netzwerkeinstellungen übernehmen"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:135
+#: includes/settings/class-onlyoffice-plugin-settings.php:141
 msgid "Connection Settings"
 msgstr "Verbindungseinstellungen"
 
@@ -106,15 +106,15 @@ msgstr "Keine Dateien zum Öffnen oder Bearbeiten in ONLYOFFICE Docs gefunden."
 msgid "Add ONLYOFFICE Docs editor on page"
 msgstr "ONLYOFFICE Docs zur Seite hinzufügen"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:355
+#: includes/settings/class-onlyoffice-plugin-settings.php:400
 msgid "ONLYOFFICE Docs Cloud"
 msgstr "ONLYOFFICE Docs Cloud"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:356
+#: includes/settings/class-onlyoffice-plugin-settings.php:401
 msgid "Easily launch the editors in the cloud without downloading and installation"
 msgstr "Öffnen Sie die Editoren in der Cloud einfach ohne Herunterladen und Installation"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:360
+#: includes/settings/class-onlyoffice-plugin-settings.php:405
 msgid "Get Now"
 msgstr "Jetzt erhalten"
 
@@ -135,7 +135,7 @@ msgstr "Schaltfläche 'In ONLYOFFICE öffnen' anzeigen"
 msgid "File not found!"
 msgstr "Datei nicht gefunden!"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:543
+#: includes/settings/class-onlyoffice-plugin-settings.php:588
 msgid "Settings update"
 msgstr "Einstellungen aktualisieren"
 
@@ -152,7 +152,8 @@ msgid "Do you want to apply the network settings?"
 msgstr "Möchten Sie die Netzwerkeinstellungen übernehmen?"
 
 #. Plugin Name of the plugin
-#: onlyoffice.php includes/files/class-onlyoffice-plugin-files.php:53
+#: onlyoffice.php
+#: includes/files/class-onlyoffice-plugin-files.php:53
 msgid "ONLYOFFICE Docs"
 msgstr "ONLYOFFICE Docs"
 
@@ -249,14 +250,14 @@ msgstr "Kopiert!"
 msgid "Search"
 msgstr "Suche"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:431
+#: includes/settings/class-onlyoffice-plugin-settings.php:476
 msgid "Settings saved."
 msgstr "Einstellungen gespeichert."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:546
+#: includes/settings/class-onlyoffice-plugin-settings.php:591
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:547
+#: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
 msgstr "OK"
