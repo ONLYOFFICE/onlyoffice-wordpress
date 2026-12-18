@@ -13,23 +13,23 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 "X-Generator: Poedit 3.4.1\n"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:151
+#: includes/settings/class-onlyoffice-plugin-settings.php:157
 msgid "Document Editing Service address"
 msgstr "Адрес службы редактирования документов"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:165
+#: includes/settings/class-onlyoffice-plugin-settings.php:171
 msgid "Document server JWT secret key"
 msgstr "Секретный ключ JWT сервера документов"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:173
+#: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Secret key (leave blank to disable)"
 msgstr "Секретный ключ (оставьте пустым для отключения)"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:179
+#: includes/settings/class-onlyoffice-plugin-settings.php:185
 msgid "Authorization header"
 msgstr "Заголовок авторизации"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:187
+#: includes/settings/class-onlyoffice-plugin-settings.php:193
 msgid "Leave blank to use default header"
 msgstr "Оставьте пустым, чтобы использовать заголовок по умолчанию"
 
@@ -38,7 +38,7 @@ msgstr "Оставьте пустым, чтобы использовать за�
 msgid "Open in ONLYOFFICE"
 msgstr "Открыть в ONLYOFFICE"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:343
+#: includes/settings/class-onlyoffice-plugin-settings.php:388
 msgid "Save Settings"
 msgstr "Сохранить настройки"
 
@@ -60,33 +60,33 @@ msgstr "Файлы"
 msgid "ONLYOFFICE Docs Settings"
 msgstr "Настройки ONLYOFFICE Docs"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:279
+#: includes/settings/class-onlyoffice-plugin-settings.php:324
 msgid "Configure ONLYOFFICE Docs plugin settings."
 msgstr "Настройте параметры плагина ONLYOFFICE Docs."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:252
+#: includes/settings/class-onlyoffice-plugin-settings.php:297
 msgid "Configure ONLYOFFICE Docs plugin settings for the whole network."
 msgstr "Настройте параметры плагина ONLYOFFICE Docs для всей сети."
 
 #. translators: %s: Title WP Site.
-#: includes/settings/class-onlyoffice-plugin-settings.php:257
+#: includes/settings/class-onlyoffice-plugin-settings.php:302
 #, php-format
 msgid "Configure ONLYOFFICE Docs plugin settings for %s site."
 msgstr "Настройте параметры плагина ONLYOFFICE Docs для сайта %s."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:271
+#: includes/settings/class-onlyoffice-plugin-settings.php:316
 msgid "Blocked from changing settings by the Network administrator"
 msgstr "Администратор сети заблокировал изменение настроек."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:203
+#: includes/settings/class-onlyoffice-plugin-settings.php:209
 msgid "Allow site administrators to configure plugin for their sites"
 msgstr "Разрешить администраторам сайта настраивать плагин для своих сайтов"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:143
+#: includes/settings/class-onlyoffice-plugin-settings.php:149
 msgid "Inherit Network Settings"
 msgstr "Наследовать настройки сети"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:135
+#: includes/settings/class-onlyoffice-plugin-settings.php:141
 msgid "Connection Settings"
 msgstr "Настройки соединения"
 
@@ -106,15 +106,15 @@ msgstr "Не найдены файлы для редактирования ил�
 msgid "Add ONLYOFFICE Docs editor on page"
 msgstr "Добавить редактор ONLYOFFICE Docs на страницу"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:355
+#: includes/settings/class-onlyoffice-plugin-settings.php:400
 msgid "ONLYOFFICE Docs Cloud"
 msgstr "ONLYOFFICE Docs Cloud"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:356
+#: includes/settings/class-onlyoffice-plugin-settings.php:401
 msgid "Easily launch the editors in the cloud without downloading and installation"
 msgstr "Легко запускайте редакторы в облаке без скачивания и установки"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:360
+#: includes/settings/class-onlyoffice-plugin-settings.php:405
 msgid "Get Now"
 msgstr "Получить сейчас"
 
@@ -135,7 +135,7 @@ msgstr "Показать кнопку Открыть в ONLYOFFICE"
 msgid "File not found!"
 msgstr "Файл не найден!"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:543
+#: includes/settings/class-onlyoffice-plugin-settings.php:588
 msgid "Settings update"
 msgstr "Обновление настроек"
 
@@ -155,109 +155,118 @@ msgstr "Хотите применить настройки сети?"
 #: onlyoffice.php
 #: includes/files/class-onlyoffice-plugin-files.php:53
 msgid "ONLYOFFICE Docs"
-msgstr ""
+msgstr "ONLYOFFICE Docs"
 
 #. Plugin URI of the plugin
 #: onlyoffice.php
 msgid "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
-msgstr ""
+msgstr "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
 
 #. Description of the plugin
 #: onlyoffice.php
 msgid "Add ONLYOFFICE Docs blocks to posts to allow your site visitors to view the inserted file without downloading. Edit and collaborate on office documents from the admin dashboard."
-msgstr ""
+msgstr "Добавляйте блоки ONLYOFFICE Docs в записи, чтобы посетители сайта могли просматривать вставленный файл без скачивания. Редактируйте офисные документы и работайте над ними совместно из панели администратора."
 
 #. Author of the plugin
 #: onlyoffice.php
 msgid "Ascensio System SIA"
-msgstr ""
+msgstr "Ascensio System SIA"
 
 #. Author URI of the plugin
 #: onlyoffice.php
 msgid "https://www.onlyoffice.com"
-msgstr ""
+msgstr "https://www.onlyoffice.com/ru"
 
 #: controllers/js/frontend-controller.js:22
 msgid "ONLYOFFICE cannot be reached. Please contact admin"
-msgstr ""
+msgstr "Приложение ONLYOFFICE недоступно. Пожалуйста, свяжитесь с администратором"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Width"
-msgstr ""
+msgstr "Ширина"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Height"
-msgstr ""
+msgstr "Высота"
 
 #: editor.php:69
 msgid "Sorry, you are not allowed to view this item."
-msgstr ""
+msgstr "К сожалению, у вас нет прав на просмотр этого элемента."
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:140
 msgid "Name"
-msgstr ""
+msgstr "Имя"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:141
 msgid "Extension"
-msgstr ""
+msgstr "Расширение"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:142
 msgid "Date"
-msgstr ""
+msgstr "Дата"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:143
 msgid "Size"
-msgstr ""
+msgstr "Размер"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:144
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Link"
-msgstr ""
+msgstr "Ссылка"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #, php-format
 msgid "Last edited by %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Последнее изменение: %1$s, %2$s в %3$s"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr ""
+msgstr "j F Y"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr ""
+msgstr "H:i"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 #, php-format
 msgid "Last edited on %1$s at %2$s"
-msgstr ""
+msgstr "Последнее изменение: %1$s в %2$s"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Copy URL"
-msgstr ""
+msgstr "Копировать URL"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:308
 msgid "Copied!"
-msgstr ""
+msgstr "Скопировано!"
 
 #: includes/files/class-onlyoffice-plugin-files.php:107
 msgid "Search"
-msgstr ""
+msgstr "Поиск"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:431
+#: includes/settings/class-onlyoffice-plugin-settings.php:476
 msgid "Settings saved."
-msgstr ""
+msgstr "Настройки сохранены."
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:546
+#: includes/settings/class-onlyoffice-plugin-settings.php:591
 msgid "Cancel"
-msgstr ""
+msgstr "Отменить"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:547
+#: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
-msgstr ""
+msgstr "OK"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "Показать секретный ключ"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "Скрыть секретный ключ"

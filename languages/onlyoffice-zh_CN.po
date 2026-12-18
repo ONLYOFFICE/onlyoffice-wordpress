@@ -13,23 +13,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.4.1\n"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:151
+#: includes/settings/class-onlyoffice-plugin-settings.php:157
 msgid "Document Editing Service address"
 msgstr "文件编辑服务地址"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:165
+#: includes/settings/class-onlyoffice-plugin-settings.php:171
 msgid "Document server JWT secret key"
 msgstr "文档服务器JWT秘钥"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:173
+#: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Secret key (leave blank to disable)"
 msgstr "秘钥(留空为关闭)"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:179
+#: includes/settings/class-onlyoffice-plugin-settings.php:185
 msgid "Authorization header"
 msgstr "授权标头"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:187
+#: includes/settings/class-onlyoffice-plugin-settings.php:193
 msgid "Leave blank to use default header"
 msgstr "留空以使用默认的标头"
 
@@ -38,7 +38,7 @@ msgstr "留空以使用默认的标头"
 msgid "Open in ONLYOFFICE"
 msgstr "用 ONLYOFFICE 打开"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:343
+#: includes/settings/class-onlyoffice-plugin-settings.php:388
 msgid "Save Settings"
 msgstr "保存设置"
 
@@ -60,29 +60,29 @@ msgstr "文件"
 msgid "ONLYOFFICE Docs Settings"
 msgstr "ONLYOFFICE 文档设置"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:252
+#: includes/settings/class-onlyoffice-plugin-settings.php:297
 msgid "Configure ONLYOFFICE Docs plugin settings for the whole network."
 msgstr "为整个网络进行 ONLYOFFICE 文档插件设置。"
 
 #. translators: %s: Title WP Site.
-#: includes/settings/class-onlyoffice-plugin-settings.php:257
+#: includes/settings/class-onlyoffice-plugin-settings.php:302
 #, php-format
 msgid "Configure ONLYOFFICE Docs plugin settings for %s site."
 msgstr "为 %s 站点进行 ONLYOFFICE 文档插件设置。"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:271
+#: includes/settings/class-onlyoffice-plugin-settings.php:316
 msgid "Blocked from changing settings by the Network administrator"
 msgstr "更改设置已被网络管理员阻止"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:203
+#: includes/settings/class-onlyoffice-plugin-settings.php:209
 msgid "Allow site administrators to configure plugin for their sites"
 msgstr "允许站点管理员为其站点配置插件"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:143
+#: includes/settings/class-onlyoffice-plugin-settings.php:149
 msgid "Inherit Network Settings"
 msgstr "继承网络设置"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:135
+#: includes/settings/class-onlyoffice-plugin-settings.php:141
 msgid "Connection Settings"
 msgstr "连接设置"
 
@@ -102,15 +102,15 @@ msgstr "未找到可在 ONLYOFFICE 文档编辑器中编辑或查看的文件。
 msgid "Add ONLYOFFICE Docs editor on page"
 msgstr "将 ONLYOFFICE 文档编辑器添加到页面上"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:355
+#: includes/settings/class-onlyoffice-plugin-settings.php:400
 msgid "ONLYOFFICE Docs Cloud"
 msgstr "ONLYOFFICE 文档云"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:356
+#: includes/settings/class-onlyoffice-plugin-settings.php:401
 msgid "Easily launch the editors in the cloud without downloading and installation"
 msgstr "无需下载和安装即可轻松启动云端编辑器"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:360
+#: includes/settings/class-onlyoffice-plugin-settings.php:405
 msgid "Get Now"
 msgstr "立即获取"
 
@@ -131,7 +131,7 @@ msgstr "显示在 ONLYOFFICE 中打开按钮"
 msgid "File not found!"
 msgstr "未找到文件！"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:543
+#: includes/settings/class-onlyoffice-plugin-settings.php:588
 msgid "Settings update"
 msgstr "设置更新"
 
@@ -151,113 +151,122 @@ msgstr "是否应用网络设置？"
 #: onlyoffice.php
 #: includes/files/class-onlyoffice-plugin-files.php:53
 msgid "ONLYOFFICE Docs"
-msgstr ""
+msgstr "ONLYOFFICE Docs"
 
 #. Plugin URI of the plugin
 #: onlyoffice.php
 msgid "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
-msgstr ""
+msgstr "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
 
 #. Description of the plugin
 #: onlyoffice.php
 msgid "Add ONLYOFFICE Docs blocks to posts to allow your site visitors to view the inserted file without downloading. Edit and collaborate on office documents from the admin dashboard."
-msgstr ""
+msgstr "在文章中添加 ONLYOFFICE Docs 区块，让网站访客无需下载即可查看插入的文件。您可以在管理后台中编辑办公文档并进行协作。"
 
 #. Author of the plugin
 #: onlyoffice.php
 msgid "Ascensio System SIA"
-msgstr ""
+msgstr "Ascensio System SIA"
 
 #. Author URI of the plugin
 #: onlyoffice.php
 msgid "https://www.onlyoffice.com"
-msgstr ""
+msgstr "https://www.onlyoffice.com/zh"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:279
+#: includes/settings/class-onlyoffice-plugin-settings.php:324
 msgid "Configure ONLYOFFICE Docs plugin settings."
-msgstr ""
+msgstr "配置 ONLYOFFICE Docs 插件设置。"
 
 #: controllers/js/frontend-controller.js:22
 msgid "ONLYOFFICE cannot be reached. Please contact admin"
-msgstr ""
+msgstr "无法联系到ONLYOFFICE。请联系管理员"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Width"
-msgstr ""
+msgstr "宽度"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Height"
-msgstr ""
+msgstr "高度"
 
 #: editor.php:69
 msgid "Sorry, you are not allowed to view this item."
-msgstr ""
+msgstr "抱歉，您无权查看此项目。"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:140
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:141
 msgid "Extension"
-msgstr ""
+msgstr "扩展名"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:142
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:143
 msgid "Size"
-msgstr ""
+msgstr "大小"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:144
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Link"
-msgstr ""
+msgstr "链接"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #, php-format
 msgid "Last edited by %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "最后编辑者：%1$s，时间：%2$s %3$s"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr ""
+msgstr "Y年n月j日"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr ""
+msgstr "H:i"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 #, php-format
 msgid "Last edited on %1$s at %2$s"
-msgstr ""
+msgstr "最后编辑时间：%1$s %2$s"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Copy URL"
-msgstr ""
+msgstr "复制 URL"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:308
 msgid "Copied!"
-msgstr ""
+msgstr "已复制！"
 
 #: includes/files/class-onlyoffice-plugin-files.php:107
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:431
+#: includes/settings/class-onlyoffice-plugin-settings.php:476
 msgid "Settings saved."
-msgstr ""
+msgstr "设置已保存。"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:546
+#: includes/settings/class-onlyoffice-plugin-settings.php:591
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:547
+#: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
-msgstr ""
+msgstr "好的"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "显示秘钥"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "隐藏秘钥"

@@ -13,23 +13,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.4.1\n"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:151
+#: includes/settings/class-onlyoffice-plugin-settings.php:157
 msgid "Document Editing Service address"
 msgstr "文書編集サービスアドレス"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:165
+#: includes/settings/class-onlyoffice-plugin-settings.php:171
 msgid "Document server JWT secret key"
 msgstr "ドキュメントサーバーのJWT秘密鍵"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:173
+#: includes/settings/class-onlyoffice-plugin-settings.php:179
 msgid "Secret key (leave blank to disable)"
 msgstr "シークレットキー (ブランクで無効)"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:179
+#: includes/settings/class-onlyoffice-plugin-settings.php:185
 msgid "Authorization header"
 msgstr "認証ヘッダー"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:187
+#: includes/settings/class-onlyoffice-plugin-settings.php:193
 msgid "Leave blank to use default header"
 msgstr "デフォルトのヘッダーを使用したい場合は空白にしてください"
 
@@ -38,7 +38,7 @@ msgstr "デフォルトのヘッダーを使用したい場合は空白にして
 msgid "Open in ONLYOFFICE"
 msgstr "ONLYOFFICEで開く"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:343
+#: includes/settings/class-onlyoffice-plugin-settings.php:388
 msgid "Save Settings"
 msgstr "設定を保存する"
 
@@ -60,33 +60,33 @@ msgstr "ファイル"
 msgid "ONLYOFFICE Docs Settings"
 msgstr "ONLYOFFICE Docsの設定"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:279
+#: includes/settings/class-onlyoffice-plugin-settings.php:324
 msgid "Configure ONLYOFFICE Docs plugin settings."
 msgstr "ONLYOFFICE Docsプラグインの設定"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:252
+#: includes/settings/class-onlyoffice-plugin-settings.php:297
 msgid "Configure ONLYOFFICE Docs plugin settings for the whole network."
 msgstr "ネットワーク全体のONLYOFFICE Docsプラグイン設定を行う"
 
 #. translators: %s: Title WP Site.
-#: includes/settings/class-onlyoffice-plugin-settings.php:257
+#: includes/settings/class-onlyoffice-plugin-settings.php:302
 #, php-format
 msgid "Configure ONLYOFFICE Docs plugin settings for %s site."
 msgstr "%s サイトのONLYOFFICE Docsプラグイン設定を行う"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:271
+#: includes/settings/class-onlyoffice-plugin-settings.php:316
 msgid "Blocked from changing settings by the Network administrator"
 msgstr "ネットワーク管理者による設定の変更がブロックされています"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:203
+#: includes/settings/class-onlyoffice-plugin-settings.php:209
 msgid "Allow site administrators to configure plugin for their sites"
 msgstr "サイト管理者が自分のサイトのプラグインを設定できるようにする"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:143
+#: includes/settings/class-onlyoffice-plugin-settings.php:149
 msgid "Inherit Network Settings"
 msgstr "ネットワーク設定の継承"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:135
+#: includes/settings/class-onlyoffice-plugin-settings.php:141
 msgid "Connection Settings"
 msgstr "接続設定"
 
@@ -106,15 +106,15 @@ msgstr "ONLYOFFICE Docsエディタで編集・閲覧可能なファイルは見
 msgid "Add ONLYOFFICE Docs editor on page"
 msgstr "ONLYOFFICE Docsエディタ追加ページ"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:355
+#: includes/settings/class-onlyoffice-plugin-settings.php:400
 msgid "ONLYOFFICE Docs Cloud"
 msgstr "ONLYOFFICEドキュメントエディタをページに追加する"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:356
+#: includes/settings/class-onlyoffice-plugin-settings.php:401
 msgid "Easily launch the editors in the cloud without downloading and installation"
 msgstr "ダウンロードやインストールをすることなく、クラウド上で簡単にエディタを起動することができます"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:360
+#: includes/settings/class-onlyoffice-plugin-settings.php:405
 msgid "Get Now"
 msgstr "今すぐ使ってみる"
 
@@ -135,7 +135,7 @@ msgstr "「ONLYOFFICEで開く」ボタンを表示"
 msgid "File not found!"
 msgstr "ファイルが見つかりません！"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:543
+#: includes/settings/class-onlyoffice-plugin-settings.php:588
 msgid "Settings update"
 msgstr "設定の更新"
 
@@ -155,109 +155,118 @@ msgstr "ネットワーク設定を適用しますか？"
 #: onlyoffice.php
 #: includes/files/class-onlyoffice-plugin-files.php:53
 msgid "ONLYOFFICE Docs"
-msgstr ""
+msgstr "ONLYOFFICE Docs"
 
 #. Plugin URI of the plugin
 #: onlyoffice.php
 msgid "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
-msgstr ""
+msgstr "https://github.com/ONLYOFFICE/onlyoffice-wordpress"
 
 #. Description of the plugin
 #: onlyoffice.php
 msgid "Add ONLYOFFICE Docs blocks to posts to allow your site visitors to view the inserted file without downloading. Edit and collaborate on office documents from the admin dashboard."
-msgstr ""
+msgstr "投稿に ONLYOFFICE Docs ブロックを追加すると、サイトの訪問者は挿入されたファイルをダウンロードせずに閲覧できます。管理ダッシュボードからオフィス文書を編集し、共同作業を行えます。"
 
 #. Author of the plugin
 #: onlyoffice.php
 msgid "Ascensio System SIA"
-msgstr ""
+msgstr "Ascensio System SIA"
 
 #. Author URI of the plugin
 #: onlyoffice.php
 msgid "https://www.onlyoffice.com"
-msgstr ""
+msgstr "https://www.onlyoffice.com/ja"
 
 #: controllers/js/frontend-controller.js:22
 msgid "ONLYOFFICE cannot be reached. Please contact admin"
-msgstr ""
+msgstr "ONLYOFFICE に接続できません。管理者にお問い合わせください"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Width"
-msgstr ""
+msgstr "幅"
 
 #: onlyoffice-wordpress-block/build/index.js:1
 msgid "Height"
-msgstr ""
+msgstr "高さ"
 
 #: editor.php:69
 msgid "Sorry, you are not allowed to view this item."
-msgstr ""
+msgstr "申し訳ありませんが、この項目を表示する権限がありません。"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:140
 msgid "Name"
-msgstr ""
+msgstr "タイトル"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:141
 msgid "Extension"
-msgstr ""
+msgstr "拡張子"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:142
 msgid "Date"
-msgstr ""
+msgstr "日付"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:143
 msgid "Size"
-msgstr ""
+msgstr "サイズ"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:144
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Link"
-msgstr ""
+msgstr "リンク"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #, php-format
 msgid "Last edited by %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "最終編集: %1$s（%2$s %3$s）"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "F j, Y"
-msgstr ""
+msgstr "Y年n月j日"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:286
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 msgid "g:i a"
-msgstr ""
+msgstr "H:i"
 
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3: Post edited time.
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:289
 #, php-format
 msgid "Last edited on %1$s at %2$s"
-msgstr ""
+msgstr "最終編集: %1$s %2$s"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:305
 msgid "Copy URL"
-msgstr ""
+msgstr "URL をコピー"
 
 #: includes/files/class-onlyoffice-plugin-files-list-table.php:308
 msgid "Copied!"
-msgstr ""
+msgstr "コピーしました！"
 
 #: includes/files/class-onlyoffice-plugin-files.php:107
 msgid "Search"
-msgstr ""
+msgstr "検索"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:431
+#: includes/settings/class-onlyoffice-plugin-settings.php:476
 msgid "Settings saved."
-msgstr ""
+msgstr "設定を保存しました。"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:546
+#: includes/settings/class-onlyoffice-plugin-settings.php:591
 msgid "Cancel"
-msgstr ""
+msgstr "キャンセル"
 
-#: includes/settings/class-onlyoffice-plugin-settings.php:547
+#: includes/settings/class-onlyoffice-plugin-settings.php:592
 msgid "OK"
-msgstr ""
+msgstr "OK"
+
+#: includes/settings/class-onlyoffice-plugin-settings.php:261
+#: admin/js/settings.js:69
+msgid "Show secret key"
+msgstr "シークレットキーを表示"
+
+#: admin/js/settings.js:69
+msgid "Hide secret key"
+msgstr "シークレットキーを非表示"
