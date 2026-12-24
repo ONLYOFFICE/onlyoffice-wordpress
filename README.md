@@ -13,7 +13,7 @@ This plugin enables users to edit, view, and collaborate on office documents dir
 - Edit and view text documents, spreadsheets, presentations, and PDF forms.
 - Collaborate on documents in real time using:
   - Two co-editing modes (Fast and Strict);
-  - Track Changes and Version History;
+  - Track Changes;
   - Comments and built-in chat.
 - Add ONLYOFFICE blocks to posts to insert documents in the embedded mode.
 
@@ -40,16 +40,16 @@ ONLYOFFICE Docs (Document Server) must be accessible from both WordPress and cli
 
 ### 🖥️ Self-hosted
 
-- **Community Edition (Free):** [Docker guide](https://github.com/ONLYOFFICE/Docker-DocumentServer) or [manual installation](https://helpcenter.onlyoffice.com/installation/docs-community-install-ubuntu.aspx)
+- **Community Edition (Free):** [Docker guide](https://github.com/ONLYOFFICE/Docker-DocumentServer) or [manual installation](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu)
 - **Enterprise Edition:** [Installation guide](https://helpcenter.onlyoffice.com/docs/installation/enterprise)
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
 ### ☁️ Cloud
 
-If you prefer not to maintain your own server, use **ONLYOFFICE Docs Cloud**, which requires no installation or configuration.
+If you prefer not to maintain your own server, use **ONLYOFFICE Docs Connect**, which requires no installation.
 
-👉 [Get started here](https://www.onlyoffice.com/docs-registration)
+👉 [Get started here](https://www.onlyoffice.com/signup)
 
 ## Installing ONLYOFFICE Docs plugin for WordPress
 
@@ -62,7 +62,7 @@ If you prefer not to maintain your own server, use **ONLYOFFICE Docs Cloud**, wh
 5. Click **Choose File** and select the downloaded zipped plugin.
 6. Once the plugin is installed, click **Activate**.
 
-Alternatively, you can clone the master branch (and then activate the plugin from the WordPress administrative dashboard as well):
+Alternatively, you can clone the main branch (and then activate the plugin from the WordPress administrative dashboard as well):
 
 ```
 cd wp-content/plugins
@@ -109,7 +109,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubWordPress#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubWordPress#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubWordPress)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubWordPress)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
